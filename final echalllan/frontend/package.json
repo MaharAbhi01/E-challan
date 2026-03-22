@@ -1,0 +1,28 @@
+{
+  "name": "echlaan-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "all": "^0.0.0",
+    "axios": "1.4.0",
+    "daisyui": "^5.3.10",
+    "framer-motion": "^10.18.0",
+    "lucide-react": "^0.268.0",
+    "razorpay": "^2.9.6",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-router-dom": "^6.14.1",
+    "recharts": "2.5.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "10.4.14",
+    "postcss": "8.4.31",
+    "tailwindcss": "^3.4.14",
+    "vite": "5.0.0"
+  }
+}
